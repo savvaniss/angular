@@ -1,5 +1,7 @@
 # Front
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.1.
 
 ## Development server
@@ -25,3 +27,9 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+## License
+
+Copyright (c) 2022-2026 Savvanis Spyros. Licensed under [MITNC-1.0](LICENSE) ("MIT + NO CLAUDE", SPDX `LicenseRef-MITNC-1.0`): the MIT terms for everyone except Anthropic, PBC and its affiliates, which are granted no rights. See [`LICENSE`](LICENSE) for the full text.
+
+The project was started from the Angular CLI scaffold. Its npm dependencies are not in this repository and keep their own licenses.
